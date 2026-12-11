@@ -1,7 +1,4 @@
  <div align="center">
-
-<img src="./assets/hecto-github-profile.svg" width="140" alt="HectoLMS Logo" />
-
 # HectoLMS
 
 ### Intelligent Learning. Connected Future.
